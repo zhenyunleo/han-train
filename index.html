@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>涵的火车资料库 · 中国车型 / 亚洲车 / 车次 / 车站</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚄</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true"><img src="images/hero.jpg" alt=""></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="badge">纯静态 · 示例数据可自由编辑</div>
+    <h1><span class="emoji">🚄</span> 涵的火车资料库</h1>
+    <p>中国 + 亚洲的车型、车次与车站资料 —— 图片入口、按国家分区、点开看详情。数据持续补充中。</p>
+    <div class="hero-stats" id="heroStats"></div>
+  </div>
+  <div class="hero-curve" aria-hidden="true"></div>
+</header>
+
+<div class="wrap">
+
+  <div class="toolbar">
+    <div class="search">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#5b6775" stroke-width="2">
+        <circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input id="searchInput" type="text" placeholder="搜索车型 / 车次号 / 车站 / 国家……" autocomplete="off">
+    </div>
+    <div class="filters" id="filters"></div>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div class="grid" id="grid"></div>
+
+  <footer>
+    资料为公开信息整理的示例数据，仅供学习与收藏参考 · 图片来自
+    <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>
+    真实实拍照片（已全部下载至本地 <code>images/</code> 目录，离线也能完整显示；均遵循各自许可，署名见各详情页）
+    · 顶部横幅为站点题图 · 补充资料编辑 <code>data.js</code> 即可
+  </footer>
+</div>
+
+<!-- 返回顶部 -->
+<button id="toTop" aria-label="返回顶部" title="返回顶部">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 19V5"/><path d="M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<!-- 详情弹层 -->
+<div class="mask" id="mask">
+  <div id="modal"><div class="modal"></div></div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
